@@ -92,15 +92,11 @@ A full-stack movie and TV discovery platform featuring title search, trailers, p
 
 ### 📸 Framebox — Intelligent Photo Library
 
-A private photo management platform featuring AI-based face grouping, background image processing and automated email notifications. Deployed and tested using a temporary AWS infrastructure.
+A private photo management platform featuring AI-based face grouping, personalized face labelling, asynchronous image processing and automated email notifications. Deployed and tested on AWS using CloudFormation.
 
-**Tech:** FastAPI, PostgreSQL, OpenCV, Docker, AWS, CloudFormation
+**Tech:** FastAPI, PostgreSQL, OpenCV, Docker, AWS EC2, RDS, S3, SQS, Rekognition, SES
 
-### 🛡️ Adaptive GenAI Honeynet
-
-An adaptive cybersecurity framework combining Software-Defined Networking, Generative AI, machine learning-based intrusion detection and reinforcement learning for automated network defense.
-
-**Tech:** Python, Mininet, Ryu, Scikit-learn, Ollama, Double-DQN
+[Repository](https://github.com/Sinchana03/framebox-aws-portfolio)
 
 ### 🌸 Mama Mentor
 
