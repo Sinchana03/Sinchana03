@@ -98,6 +98,19 @@ A private photo management platform featuring AI-based face grouping, personaliz
 
 [Repository](https://github.com/Sinchana03/framebox-aws-portfolio)
 
+### 🛡️ Adaptive Adversarial AI-Powered Honeynet for Real-Time Defense in SDN
+
+A research-based cybersecurity framework that combines Software-Defined Networking (SDN), Generative AI, Machine Learning and Reinforcement Learning for adaptive network defense and intelligent cyber-deception.
+
+- Developed five AI-powered decoy services using Llama 3.2 and Ollama.
+- Trained Random Forest intrusion detection models on CICIDS2017, UNSW-NB15 and TON IoT datasets.
+- Implemented a Double-DQN response advisor with automated traffic redirection and safety mechanisms.
+- Designed a self-learning pipeline for continuous model retraining and adaptive defense.
+
+**Tech:** Python, Mininet, Ryu, Open vSwitch, OpenFlow, Scikit-learn, NumPy, Ollama, Llama 3.2, Docker, CICFlowMeter
+
+**Category:** Final-Year Capstone | AI/ML | Cybersecurity | Computer Networks
+
 ### 🌸 Mama Mentor
 
 A multilingual AI-powered postpartum care assistant featuring source-grounded conversational assistance, appointment scheduling, medication tracking and community discussions.
@@ -106,11 +119,21 @@ A multilingual AI-powered postpartum care assistant featuring source-grounded co
 
 ## 🔬 Research Experience
 
-**Research Intern — CCNCS, PES University**
+### Research Intern — CCNCS, PES University
+*June 2026 – July 2026*
 
-Worked on EphemeralGuard, an event-triggered volatile memory acquisition and secure evidence preservation framework for serverless environments.
+Worked on **EphemeralGuard**, an event-triggered volatile memory acquisition and secure evidence preservation framework for serverless environments, focusing on automated forensic acquisition, data integrity and secure cloud storage.
 
 **Tech:** Python, Falco, eBPF, Docker, AWS Lambda, S3, SQS, KMS
+
+### Academic Research — Adaptive Adversarial AI-Powered Honeynet for Real-Time Defense in SDN
+*August 2025 - September 2026 | PES University*
+
+Conducted collaborative research on adaptive network defense by integrating Generative AI, Software-Defined Networking, Machine Learning and Reinforcement Learning. Investigated intrusion detection, intelligent cyber-deception, automated threat containment and continuous model adaptation.
+
+Co-authored and submitted a research paper based on the proposed framework and its experimental evaluation.
+
+**Tech:** Python, Mininet, Ryu, OpenFlow, Scikit-learn, Ollama, Llama 3.2, Double-DQN, Docker
 
 ## 🏆 Achievements
 
