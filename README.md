@@ -117,6 +117,8 @@ A multilingual AI-powered postpartum care assistant featuring source-grounded co
 
 **Tech:** Python, JavaScript, SQLite, Groq API
 
+[Live link](https://3.110.183.14.sslip.io/)
+
 ## 🔬 Research Experience
 
 ### Research Intern — CCNCS, PES University
